@@ -1,0 +1,75 @@
+<div class="users-header">
+  <h2>Users Management</h2>
+  <button mat-raised-button color="primary" (click)="openCreateUserDialog()">
+    <mat-icon>add</mat-icon>
+    Add User
+  </button>
+</div>
+
+<div class="loading-container" *ngIf="loading">
+  <mat-spinner diameter="50"></mat-spinner>
+  <p>Loading users...</p>
+</div>
+
+<table mat-table [dataSource]="dataSource" class="mat-elevation-z8" *ngIf="!loading">
+
+  <!-- Name Column -->
+  <ng-container matColumnDef="name">
+    <th mat-header-cell *matHeaderCellDef> Name </th>
+    <td mat-cell *matCellDef="let user"> {{ user.firstName }} {{ user.lastName }} </td>
+  </ng-container>
+
+  <!-- Email Column -->
+  <ng-container matColumnDef="email">
+    <th mat-header-cell *matHeaderCellDef> Email </th>
+    <td mat-cell *matCellDef="let user"> {{ user.email }} </td>
+  </ng-container>
+
+  <!-- Username Column -->
+  <ng-container matColumnDef="userName">
+    <th mat-header-cell *matHeaderCellDef> Username </th>
+    <td mat-cell *matCellDef="let user"> {{ user.userName }} </td>
+  </ng-container>
+
+  <!-- Roles Column -->
+  <ng-container matColumnDef="roles">
+    <th mat-header-cell *matHeaderCellDef> Roles </th>
+    <td mat-cell *matCellDef="let user">
+      <div class="roles-container">
+        <span *ngFor="let role of user.roles" class="role-chip">
+          {{ role }}
+          <button mat-icon-button (click)="removeRole(user, role)" class="remove-role-btn">
+            <mat-icon>close</mat-icon>
+          </button>
+        </span>
+      </div>
+    </td>
+  </ng-container>
+
+  <!-- Actions Column -->
+  <ng-container matColumnDef="actions">
+    <th mat-header-cell *matHeaderCellDef> Add Role </th>
+    <td mat-cell *matCellDef="let user">
+      <div class="add-role-container">
+        <mat-select
+          [(value)]="selectedRole[user.id]"
+          placeholder="Select role"
+          class="role-select">
+          <mat-option *ngFor="let role of availableRoles" [value]="role.id">
+            {{ role.name }}
+          </mat-option>
+        </mat-select>
+        <button
+          mat-raised-button
+          color="primary"
+          (click)="assignRole(user)"
+          [disabled]="!selectedRole[user.id]">
+          Add
+        </button>
+      </div>
+    </td>
+  </ng-container>
+
+  <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+  <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+</table>

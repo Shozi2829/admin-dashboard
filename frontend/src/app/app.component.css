@@ -1,0 +1,11 @@
+.main-content {
+  margin-left: 200px; /* Sidebar width */
+  margin-top: 60px; /* Header height */
+  margin-bottom: 60px; /* Footer height */
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}
+
+.main-content.sidebar-collapsed {
+  margin-left: 0px;
+}

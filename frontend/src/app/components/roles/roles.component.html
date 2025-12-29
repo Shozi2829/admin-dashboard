@@ -1,0 +1,24 @@
+<div class="roles-header">
+  <h2>Roles Management</h2>
+  <button mat-raised-button color="primary" (click)="openCreateRoleDialog()">
+    <mat-icon>add</mat-icon>
+    Add Role
+  </button>
+</div>
+
+<div class="loading-container" *ngIf="loading">
+  <mat-spinner diameter="50"></mat-spinner>
+  <p>Loading roles...</p>
+</div>
+
+<div class="roles-grid" *ngIf="!loading">
+  <div class="role-card" *ngFor="let role of dataSource.data">
+    <div class="role-card-content">
+      <h3>{{ role.name }}</h3>
+      <div class="role-badge">
+        <mat-icon>verified_user</mat-icon>
+        <span>Active Role</span>
+      </div>
+    </div>
+  </div>
+</div>

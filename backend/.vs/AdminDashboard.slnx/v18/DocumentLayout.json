@@ -1,0 +1,428 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\managers\\usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\managers\\usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\models\\roles\\removeorassignrolerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\models\\roles\\removeorassignrolerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\imanagers\\iusermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\imanagers\\iusermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\models\\users\\adduserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\models\\users\\adduserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\models\\identity\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\models\\identity\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\models\\roles\\addrolerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\models\\roles\\addrolerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\managers\\rolemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\managers\\rolemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\imanagers\\irolemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\imanagers\\irolemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\models\\users\\getusersresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\models\\users\\getusersresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\models\\users\\registrationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\models\\users\\registrationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Migrations\\20251227151826_firstAndLastNameAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AdminDashboard\\Migrations\\20251227151826_firstAndLastNameAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\migrations\\20251226184734_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\migrations\\20251226184734_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\applicationdbcontext\\admindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\applicationdbcontext\\admindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\admindashboard.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\admindashboard.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|d:\\personal\\angular\\admin-dashboard\\admindashboard\\admindashboard\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2DF59994-EDA9-51BC-3481-DB12B289D930}|AdminDashboard\\AdminDashboard.csproj|solutionrelative:admindashboard\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 198,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 245,
+          "SelectedChildIndex": 26,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddRoleRequest.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Roles\\AddRoleRequest.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Models\\Roles\\AddRoleRequest.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Roles\\AddRoleRequest.cs",
+              "RelativeToolTip": "AdminDashboard\\Models\\Roles\\AddRoleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:37:13.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RemoveOrAssignRoleRequest.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Roles\\RemoveOrAssignRoleRequest.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Models\\Roles\\RemoveOrAssignRoleRequest.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Roles\\RemoveOrAssignRoleRequest.cs",
+              "RelativeToolTip": "AdminDashboard\\Models\\Roles\\RemoveOrAssignRoleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:15:23.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20251227151826_firstAndLastNameAdded.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Migrations\\20251227151826_firstAndLastNameAdded.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Migrations\\20251227151826_firstAndLastNameAdded.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Migrations\\20251227151826_firstAndLastNameAdded.cs",
+              "RelativeToolTip": "AdminDashboard\\Migrations\\20251227151826_firstAndLastNameAdded.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:18:26.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetUsersResponse.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Users\\GetUsersResponse.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Models\\Users\\GetUsersResponse.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Users\\GetUsersResponse.cs",
+              "RelativeToolTip": "AdminDashboard\\Models\\Users\\GetUsersResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:09:39.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Controllers\\RoleController.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "AdminDashboard\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwBYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T14:30:05.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoleManager.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Managers\\RoleManager.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Managers\\RoleManager.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Managers\\RoleManager.cs",
+              "RelativeToolTip": "AdminDashboard\\Managers\\RoleManager.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwB0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T14:22:04.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRoleManager.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\IManagers\\IRoleManager.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\IManagers\\IRoleManager.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\IManagers\\IRoleManager.cs",
+              "RelativeToolTip": "AdminDashboard\\IManagers\\IRoleManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T14:21:04.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegistrationResponse.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Users\\RegistrationResponse.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Models\\Users\\RegistrationResponse.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Users\\RegistrationResponse.cs",
+              "RelativeToolTip": "AdminDashboard\\Models\\Users\\RegistrationResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T19:43:49.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\mapper\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\mapper\\MappingProfile.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\mapper\\MappingProfile.cs",
+              "RelativeToolTip": "AdminDashboard\\mapper\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T19:13:31.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddUserDto.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Users\\AddUserDto.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Models\\Users\\AddUserDto.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Users\\AddUserDto.cs",
+              "RelativeToolTip": "AdminDashboard\\Models\\Users\\AddUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T19:00:10.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserManager.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\IManagers\\IUserManager.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\IManagers\\IUserManager.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\IManagers\\IUserManager.cs",
+              "RelativeToolTip": "AdminDashboard\\IManagers\\IUserManager.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T18:58:39.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserManager.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Managers\\UserManager.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Managers\\UserManager.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Managers\\UserManager.cs",
+              "RelativeToolTip": "AdminDashboard\\Managers\\UserManager.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAuwHkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T18:58:13.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Controllers\\UserController.cs",
+              "RelativeToolTip": "AdminDashboard\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T18:56:39.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Identity\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Models\\Identity\\ApplicationUser.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Models\\Identity\\ApplicationUser.cs",
+              "RelativeToolTip": "AdminDashboard\\Models\\Identity\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T18:51:15.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251226184734_InitialMigration.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Migrations\\20251226184734_InitialMigration.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Migrations\\20251226184734_InitialMigration.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Migrations\\20251226184734_InitialMigration.cs",
+              "RelativeToolTip": "AdminDashboard\\Migrations\\20251226184734_InitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T18:47:35.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\appsettings.json",
+              "RelativeDocumentMoniker": "AdminDashboard\\appsettings.json",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\appsettings.json",
+              "RelativeToolTip": "AdminDashboard\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-26T18:36:26.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminDbContext.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\ApplicationDbContext\\AdminDbContext.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\ApplicationDbContext\\AdminDbContext.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\ApplicationDbContext\\AdminDbContext.cs",
+              "RelativeToolTip": "AdminDashboard\\ApplicationDbContext\\AdminDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T18:34:36.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminDashboard.http",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\AdminDashboard.http",
+              "RelativeDocumentMoniker": "AdminDashboard\\AdminDashboard.http",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\AdminDashboard.http",
+              "RelativeToolTip": "AdminDashboard\\AdminDashboard.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-26T18:27:21.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Program.cs",
+              "RelativeDocumentMoniker": "AdminDashboard\\Program.cs",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Program.cs",
+              "RelativeToolTip": "AdminDashboard\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T18:25:44.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AdminDashboard\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Personal\\Angular\\admin-dashboard\\AdminDashboard\\AdminDashboard\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AdminDashboard\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-26T18:23:51.477Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 245,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{605322a2-17ae-43f4-b60f-766556e46c87}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
